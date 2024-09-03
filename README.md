@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/1bcrj4s-)
 # 2024-5-Y2A-Template-Repo
 
 [Digiwerkplaats](https://https://digiwerkplaatsmkb.nl/) is a organization that helps SME's (small and medium enterprises) with the digital transformation of their companies. In this block we will asssist their goals by performing research that will give important insights to these entrepeneurs. There are several topics that are of interest to SME's, and there are four main research questions that we will focus on:
