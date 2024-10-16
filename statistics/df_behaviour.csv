@@ -1,4 +1,4 @@
-ID,Industry,Scenario,Behavior Choice,age,gender,nationality,ChatbotFrequency,mean_PE,mean_UI
+ID,Industry,Scenario,Behavior Choice,age,gender,nationality,ChatbotFrequency,group_PE,group_UI
 5f53cfc2eeaa260e090f0620,Hedonic,Board Games,TO,29,female,italian,less than once a month,3.5,2.0
 665c6fbeaf50f4046ca86d06,Hedonic,Karting,TO,24,female,south africa,every day,3.5,4.0
 6605c195e4727703228ef777,Hedonic,Karting,TO,63,male,german,every day,4.5,4.333333333333333
