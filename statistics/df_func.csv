@@ -1,0 +1,333 @@
+ID,Industry,Scenario,Complexity,Input type,PU1,PU2,PU3,PU4,UI1,age,gender,nationality,ChatbotFrequency
+5f53cfc2eeaa260e090f0620,Utilitarian,Telekom trouble,Low,Written,2,2,2,2,2,29,female,italian,less than once a month
+61003647d0809aa2668cd431,Utilitarian,Telekom app,Low,Choice,3,3,3,3,3,31,male,sweden,at least once a month
+665c6fbeaf50f4046ca86d06,Utilitarian,Telekom trouble,High,Written,5,5,4,5,5,24,female,south africa,every day
+6605c195e4727703228ef777,Utilitarian,Telekom app,High,Choice,4,4,4,4,3,63,male,german,every day
+65fb3da16d2bed856350d7a3,Utilitarian,Telekom trouble,High,Written,5,5,5,5,5,29,female,kenyan,at least once a month
+5f463b6fff834e000b9d679c,Utilitarian,Telekom trouble,Low,Written,1,1,1,1,1,31,female,portuguese,at least once a month
+663ad1e9c4066faf455c913d,Utilitarian,Telekom app,High,Choice,4,4,3,4,4,26,female,philippines,at least 10 times each month
+651abfa6940617e3459e5dd5,Utilitarian,Telekom trouble,Low,Written,2,1,1,2,1,21,male,portuguese,at least once a month
+6694b2498544d5d9c6a5da1a,Utilitarian,Telekom trouble,High,Written,4,4,4,4,4,24,male,south africa,every day
+60feb47fe649c047dc5b75a5,Utilitarian,Telekom trouble,Low,Written,2,3,3,2,2,26,male,belgian,at least 10 times each month
+611a7dcc2dbcd2a013c5eccc,Utilitarian,Telekom app,Low,Choice,1,2,1,2,1,27,female,south african,at least 10 times each month
+60fcec6fe01f1f9fee1ae9d3,Utilitarian,Telekom trouble,Low,Written,1,2,1,2,2,24,female,new zealand,at least once a month
+5f3e36440f2e8d0008474ef9,Utilitarian,Telekom app,Low,Choice,3,4,3,3,2,22,male,polish,at least once a month
+5edeacd530f30b14dabe6a55,Utilitarian,Telekom app,Low,Choice,1,2,1,3,1,27,female,portuguese,less than once a month
+655f5b404a09c686df3b0143,Utilitarian,Telekom app,Low,Choice,2,4,2,4,4,19,male,portuguese,at least once a month
+5ea889a09796592de2e7af1e,Utilitarian,Telekom trouble,High,Written,3,4,4,4,4,35,female,italian,at least once a month
+614e0d800ab3a998d1bd1e58,Utilitarian,Telekom trouble,High,Written,3,4,4,4,4,32,female,venezuelan,at least 10 times each month
+669e7e481c1ca2a7e41ab2ea,Utilitarian,Telekom app,High,Choice,5,5,5,5,5,21,female,south african,every day
+5eba98ceb89aff210c709192,Utilitarian,Telekom trouble,High,Written,4,4,4,4,4,22,male,poland,at least once a month
+66b76625c45257e6bced4fea,Utilitarian,Telekom trouble,Low,Written,1,1,2,1,1,33,male,portuguese,at least once a month
+5c681639b65acc0001efc537,Utilitarian,Telekom trouble,Low,Written,3,2,3,2,3,31,female,estonian,at least once a month
+66963403ba8b89e2a6ddfd68,Utilitarian,Telekom app,High,Choice,5,5,5,5,5,22,female,spanish,less than once a month
+60bfbf3ea56be92d181d6bbb,Utilitarian,Telekom trouble,High,Written,5,5,5,5,5,23,female,portuguese,less than once a month
+66156e2820c794a9a34aad79,Utilitarian,Telekom trouble,High,Written,5,4,4,4,4,24,male,unknown,at least once a month
+616477d6533d65db91e19733,Utilitarian,Telekom app,High,Choice,4,5,4,5,4,25,male,south african,every day
+6036a87a040123d6635f7fa0,Utilitarian,Telekom trouble,Low,Written,2,2,4,3,2,20,male,polish,less than once a month
+603e80821e9e5ed5aa62a889,Utilitarian,Telekom app,Low,Choice,3,4,3,4,4,24,female,polish,at least once a month
+666d92377e3607bbf08ce90f,Utilitarian,Telekom trouble,High,Written,5,5,4,5,5,24,male,south african,every day
+65f056bbe0fc7568c787af20,Utilitarian,Telekom app,Low,Choice,3,3,3,4,4,22,male,indonesia,every day
+6693db35c1fb16b737ddce8a,Utilitarian,Telekom app,High,Choice,5,5,5,5,5,25,female,south african,every day
+637a107251feecf07028be82,Utilitarian,Telekom trouble,High,Written,5,5,5,5,5,52,female,british,at least once a month
+66a51185455af479111579cb,Utilitarian,Telekom app,Low,Choice,4,4,4,4,4,19,male,polish,at least once a month
+57f11328f283e200011bc93e,Utilitarian,Telekom app,High,Choice,3,3,3,3,2,41,female,british,less than once a month
+66a3a64f3c8295f770ac3272,Utilitarian,Telekom trouble,Low,Written,4,3,4,4,4,26,female,south african,at least 10 times each month
+66645dfa2639fc47c5bca0a6,Utilitarian,Telekom app,Low,Choice,4,4,4,4,4,24,male,czech republic,less than once a month
+60d5e9938384f6644bd5bd4d,Utilitarian,Telekom trouble,Low,Written,3,3,2,2,1,42,female,south african,at least 10 times each month
+613744726274415ebbc8d2a9,Utilitarian,Telekom trouble,Low,Written,3,2,2,3,2,24,male,south african,at least 10 times each month
+6680d8d559d86547a149d54f,Utilitarian,Telekom trouble,High,Written,5,5,5,5,5,35,female,united states,less than once a month
+6683fd9a8dbc9d9876b58c9b,Utilitarian,Telekom app,High,Choice,5,5,5,5,5,35,female,zimbabwean,every day
+60fd18cd4b7127534754a8d4,Utilitarian,Telekom app,Low,Choice,4,5,4,4,4,22,female,zimbabwean,at least 10 times each month
+62b38acba8916f148c3b8098,Utilitarian,Telekom trouble,Low,Written,4,2,2,4,1,35,female,british,at least 10 times each month
+664b31baee5579f20c5358e4,Utilitarian,Telekom trouble,Low,Written,1,2,2,2,1,27,male,malawian,at least once a month
+5faf92156055b1232afd56b9,Utilitarian,Telekom app,Low,Choice,5,5,5,4,4,25,male,polish,at least 10 times each month
+613ee5c73de62443db76d074,Utilitarian,Telekom app,High,Choice,4,4,4,4,4,31,male,south african,at least once a month
+5b8d7d77b1b22d00017e2daf,Utilitarian,Telekom app,Low,Choice,4,3,4,3,4,32,male,czech,at least 10 times each month
+6660fc25e5227a93c8c6d898,Utilitarian,Telekom trouble,Low,Written,4,2,4,3,2,25,male,polish,less than once a month
+66b098851ba0978e48ca4b42,Utilitarian,Telekom app,High,Choice,4,4,4,5,4,37,male,portuguese,at least 10 times each month
+66cb3732dc5e6690d2a43b36,Utilitarian,Telekom trouble,High,Written,4,4,4,4,2,29,female,portuguese,at least once a month
+5f67738a1aadce071e716263,Utilitarian,Telekom trouble,High,Written,5,5,5,5,4,26,female,white,less than once a month
+615a2a654f4be71b8bfa94c8,Utilitarian,Telekom app,Low,Choice,5,5,5,5,5,25,female,south african,at least 10 times each month
+584e7a66e42c2a00013099ac,Utilitarian,Telekom trouble,High,Written,4,4,4,5,5,37,female,portuguese,at least once a month
+665b1c02e29aaf66d17b791d,Utilitarian,Telekom trouble,High,Written,5,5,5,5,5,22,female,south african,at least 10 times each month
+61563a4b0def9000ccc976ec,Utilitarian,Telekom trouble,Low,Written,1,1,1,5,2,30,female,south african,at least once a month
+611cebb780fbae98c5bcc84d,Utilitarian,Telekom trouble,Low,Written,3,4,3,4,4,25,female,south african,at least 10 times each month
+613bbc01b01c173a6d911321,Utilitarian,Telekom trouble,High,Written,4,3,4,4,1,21,female,south african,less than once a month
+66703fd4b424dc5e493e3adc,Utilitarian,Telekom app,Low,Choice,5,4,4,4,5,34,male,belgian,at least 10 times each month
+6576151e5e75311b432c3b96,Utilitarian,Telekom trouble,High,Written,5,5,5,5,5,34,male,spanish,at least once a month
+589b7f625e63bf00013b2e5a,Utilitarian,Telekom trouble,Low,Written,1,1,2,2,1,35,male,polish,at least 10 times each month
+66acdb5739d47156da1d18be,Utilitarian,Telekom trouble,High,Written,4,5,4,5,5,28,female,south african,less than once a month
+6693d0e5c711c52f1320149e,Utilitarian,Telekom app,High,Choice,4,5,5,5,5,21,female,south african,at least 10 times each month
+60f1f0451c60dfa03f25531a,Utilitarian,Telekom app,High,Choice,4,5,5,5,4,31,female,south african,every day
+66d8a5fcdcdd34adcd38d1e5,Utilitarian,Telekom app,Low,Choice,4,5,4,5,5,23,male,portuguese,at least once a month
+66e356181bdfe0282dd07c87,Utilitarian,Telekom trouble,High,Written,4,4,4,4,4,62,female,canadian,at least once a month
+65e2025fc4de67d74ba271f2,Utilitarian,Telekom app,High,Choice,5,5,5,5,5,23,female,south african,every day
+661d3447f977e449bd755459,Utilitarian,Telekom app,High,Choice,4,4,4,4,3,37,male,slovak,at least once a month
+66a67135cca4efbce8327375,Utilitarian,Telekom app,High,Choice,4,4,4,4,3,23,male,south african,every day
+6105cde05e18eeaa7cc8b24f,Utilitarian,Telekom app,Low,Choice,5,4,3,4,4,26,male,south african,every day
+66a287b7a0302b57e2b96205,Utilitarian,Telekom trouble,Low,Written,1,1,1,2,1,39,male,portuguese,less than once a month
+656998a1d2d8b1331551082c,Utilitarian,Telekom trouble,Low,Written,4,3,3,4,2,40,male,netherlands,at least once a month
+60f49fa1963e8464f9d7d406,Utilitarian,Telekom app,High,Choice,5,5,5,5,5,24,female,portuguese,at least once a month
+664b50c641af886936a71fac,Utilitarian,Telekom trouble,High,Written,4,5,4,4,5,26,female,south african,every day
+66019b2e4e8fd03400e394f9,Utilitarian,Telekom app,High,Choice,5,5,5,5,5,46,female,british,at least once a month
+66cf3502ea08afada2a1076b,Utilitarian,Telekom app,High,Choice,5,4,5,4,4,25,female,south african,every day
+669d476f27367ae721b664b1,Utilitarian,Telekom app,Low,Choice,4,3,4,4,3,22,female,zimbabwean,less than once a month
+61059ab28eaa44a30ae5f466,Utilitarian,Telekom app,High,Choice,2,2,2,2,2,21,male,south african,less than once a month
+6131d01bc956974e057e9f72,Utilitarian,Telekom trouble,High,Written,4,4,4,4,4,33,female,south african,every day
+60e89bd16ee135094cbf23ec,Utilitarian,Telekom app,Low,Choice,3,4,4,4,4,25,female,south african,less than once a month
+66b76c1a8425a6fff0ac88d7,Utilitarian,Telekom trouble,Low,Written,1,1,1,2,1,24,female,south african,at least once a month
+66c49503a807af05d99fad68,Utilitarian,Telekom app,High,Choice,4,4,4,4,4,27,male,south african,every day
+664b33c939ab486472a88ace,Utilitarian,Telekom trouble,High,Written,4,5,4,4,5,25,male,kenyan,every day
+668d47c713ff36650d859118,Utilitarian,Telekom trouble,Low,Written,2,2,2,2,2,36,female,south african,at least 10 times each month
+66756b98b57dc3e151a38741,Utilitarian,Telekom app,Low,Choice,5,5,4,4,4,64,female,south african,every day
+5da74e9437d4210016492810,Utilitarian,Telekom app,Low,Choice,4,5,5,5,5,54,male,canadian,less than once a month
+66cf3774f6e07e4e6279ea16,Utilitarian,Telekom app,High,Choice,5,5,5,5,5,56,female,british,less than once a month
+666938a68c36057d8ab74e9d,Utilitarian,Telekom trouble,High,Written,4,5,4,5,4,25,female,south african,every day
+6697c2177d987a6d52b2b964,Utilitarian,Telekom trouble,Low,Written,5,4,5,5,5,33,female,south african,at least once a month
+66793f97418f09f7e4a0b656,Utilitarian,Telekom trouble,High,Written,5,5,5,5,5,30,female,south africa,every day
+612d16ff90c1ff5cff902e18,Utilitarian,Telekom trouble,High,Written,4,4,4,4,4,45,female,south african,at least once a month
+60e0907bda8ec656b17c6134,Utilitarian,Telekom app,High,Choice,5,5,5,5,5,42,female,canadian,at least once a month
+60e94a95eed542e75d045ca6,Utilitarian,Telekom trouble,High,Written,5,5,5,5,5,39,female,south african,at least once a month
+66f7a22cf32bc38603a05165,Utilitarian,Telekom app,High,Choice,4,5,5,5,4,33,male,zimbabwean,every day
+66a1023ddcd4b6e7168d98c3,Utilitarian,Telekom app,High,Choice,5,5,5,4,4,21,male,south africa,every day
+66ab9251bb25bc9c486ce04a,Utilitarian,Telekom app,Low,Choice,4,4,4,2,2,24,male,polish,at least 10 times each month
+615b37de9f81596034aeb896,Utilitarian,Telekom app,High,Choice,5,4,5,5,5,25,female,south african,every day
+6168426ad3853e5729c2770e,Utilitarian,Telekom trouble,Low,Written,2,2,2,1,1,23,female,south african,at least once a month
+66b7726512260645748420b0,Utilitarian,Telekom app,Low,Choice,5,5,5,5,5,21,female,south african,at least once a month
+66dcc3f16b5907268579a346,Utilitarian,Telekom trouble,High,Written,5,5,4,5,5,54,female,south africa,at least 10 times each month
+6664842b53a71f13d63dbe83,Utilitarian,Telekom app,Low,Choice,5,5,5,5,5,26,female,black,every day
+66927b4d9352702ee451cf28,Utilitarian,Telekom app,High,Choice,5,5,5,5,5,30,female,nigerian,at least 10 times each month
+614fbd530c7854cde85dbf43,Utilitarian,Telekom trouble,Low,Written,1,1,1,1,1,33,female,south african,at least 10 times each month
+5cd07e08db3fce00135afd9c,Utilitarian,Telekom trouble,Low,Written,2,2,2,3,2,26,male,spanish,at least once a month
+66913f5de0b10efeacb0f31b,Utilitarian,Telekom app,High,Choice,4,5,5,5,4,24,female,polish,at least once a month
+66475d61f83ac61e9bf5dacd,Utilitarian,Telekom app,Low,Choice,4,5,5,5,5,25,female,south african,at least 10 times each month
+66d5bc0e88c4f509f28f8824,Utilitarian,Telekom app,Low,Choice,5,5,5,5,5,34,female,south african,every day
+6524da5820d972fe6f9d0ac9,Utilitarian,Telekom app,Low,Choice,4,4,4,4,4,51,male,south african,at least once a month
+5f9eeebb30a3e74d62bd808a,Utilitarian,Telekom trouble,High,Written,5,4,5,5,4,22,male,polish,at least once a month
+66a9d1c0d252862c79b503c4,Utilitarian,Telekom trouble,Low,Written,4,4,4,4,4,24,female,african,at least once a month
+60f5a332d13bb868d7724c52,Utilitarian,Telekom app,High,Choice,3,4,4,4,4,37,female,portuguese,less than once a month
+5efdb1ed5b71be024f8e2104,Utilitarian,Telekom app,High,Choice,4,4,4,5,5,27,male,south african,at least 10 times each month
+664deceed1f97a96830a2176,Utilitarian,Telekom trouble,High,Written,3,4,4,4,1,34,male,swedish,at least once a month
+5fd8b3ef6a260626886363c1,Utilitarian,Telekom app,Low,Choice,4,4,3,3,3,24,male,greel,at least 10 times each month
+66d85640baa4ca2525728869,Utilitarian,Telekom trouble,Low,Written,1,1,1,1,1,24,male,greek,at least once a month
+615fdd9674ec001e9d325841,Utilitarian,Telekom app,Low,Choice,2,2,2,1,1,27,female,south african,at least once a month
+6581a3af5cb933e9ed4d7ba8,Utilitarian,Telekom app,Low,Choice,3,4,2,3,3,24,female,south african,at least once a month
+5af2d425347a4a000177a00c,Utilitarian,Telekom trouble,High,Written,4,4,4,4,4,57,male,usa,at least once a month
+5c460444c173f7000187ad06,Utilitarian,Telekom app,Low,Choice,5,4,4,3,4,21,male,israel,at least once a month
+66a6175af8c864679dae69b3,Utilitarian,Telekom trouble,Low,Written,5,5,5,5,5,25,female,south african,at least 10 times each month
+6697c756ce2d2ac402134be6,Utilitarian,Telekom app,Low,Choice,3,4,3,4,3,35,male,south africa,at least 10 times each month
+6646070b5d4bd66d46c831dc,Utilitarian,Telekom trouble,High,Written,5,5,5,5,5,23,male,dutch,at least once a month
+611e054ef17cae2d05569cc2,Utilitarian,Telekom trouble,Low,Written,3,4,2,2,2,50,male,zimbabwean,at least 10 times each month
+666f40ac4c884f3ec38046d0,Utilitarian,Telekom trouble,High,Written,4,5,5,5,4,25,male,south african,at least once a month
+66ceca5eafe43c5c9ebfb30c,Utilitarian,Telekom app,High,Choice,5,5,5,5,4,27,female,black,at least once a month
+60ddce06d1556fd085432049,Utilitarian,Telekom trouble,High,Written,5,4,4,3,4,48,male,nigerian,at least 10 times each month
+5f96a099a99ec900082909c3,Utilitarian,Telekom trouble,Low,Written,2,2,3,3,2,23,female,slovenian,at least 10 times each month
+6671d6c481d3578f72ab157f,Utilitarian,Telekom trouble,Low,Written,2,2,1,2,2,33,male,south african,at least once a month
+667d9f1861f144d3b6da3e81,Utilitarian,Telekom trouble,Low,Written,5,4,5,5,4,24,female,zimbwabwean,at least 10 times each month
+66a64b1d729fee55efe89579,Utilitarian,Telekom app,Low,Choice,5,5,5,4,4,32,female,zimbabwean,every day
+602eda053a3b7ab564f938f5,Utilitarian,Telekom trouble,High,Written,3,4,4,4,4,30,male,portuguese,at least once a month
+66ae4bb6618c4fc7d374f99e,Utilitarian,Telekom app,Low,Choice,5,5,5,5,5,31,female,south africa,every day
+66cf204f13fa5755106ccb83,Utilitarian,Telekom app,High,Choice,2,1,1,1,2,24,male,south african,every day
+668007f685093c7d9737a1aa,Utilitarian,Telekom app,Low,Choice,5,5,5,5,5,39,male,nigerian,at least 10 times each month
+664e2bcd8427c10022c3404b,Utilitarian,Telekom trouble,High,Written,4,3,3,3,3,23,female,south african,at least 10 times each month
+66d8f2111f1a60aeca1c3599,Utilitarian,Telekom trouble,High,Written,5,4,5,5,5,67,female,south african,less than once a month
+6101327737f1cdc226011570,Utilitarian,Telekom app,High,Choice,4,4,4,4,4,55,female,unknown,at least once a month
+5c10e5c5753adc0001590f2c,Utilitarian,Telekom trouble,Low,Written,2,2,2,1,2,34,female,polish,at least once a month
+612fb3ff9de32163155ceaf3,Utilitarian,Telekom app,High,Choice,4,4,4,4,4,25,female,south african,at least once a month
+660ac057e97fa9b32914bb6d,Utilitarian,Telekom app,Low,Choice,5,5,5,5,5,53,male,south african,every day
+665ee79f4163abc138a0a093,Utilitarian,Telekom app,High,Choice,5,5,5,5,5,26,female,kenyan,at least 10 times each month
+614abc44acc108636a702aa9,Utilitarian,Telekom trouble,Low,Written,5,5,5,5,5,25,male,african,at least 10 times each month
+6162b219ce146c3f929c5c4c,Utilitarian,Telekom app,High,Choice,3,4,4,4,4,28,female,south african,at least once a month
+60f43127b2b2e32120869426,Utilitarian,Telekom trouble,High,Written,4,4,5,4,5,23,male,hungarian,every day
+611fb1635c5f446a6bb2848d,Utilitarian,Telekom app,High,Choice,5,5,5,5,5,26,female,african,at least 10 times each month
+66b223908f1c34d220a67a9c,Utilitarian,Telekom trouble,Low,Written,1,1,1,1,1,30,male,south african,every day
+66b288cf788b139df178ce5e,Utilitarian,Telekom app,Low,Choice,3,3,4,4,4,31,female,united kingdom,at least 10 times each month
+616c6a09431cb82a7a8b77c4,Utilitarian,Telekom app,Low,Choice,4,5,4,5,3,27,non-binary / third gender,portuguese,less than once a month
+667b163baffe1ebea066a248,Utilitarian,Telekom app,High,Choice,3,4,4,2,1,26,male,polish,at least once a month
+58828d8beae1f900010574ba,Utilitarian,Telekom trouble,Low,Written,3,3,3,3,3,32,female,portuguese,less than once a month
+611d1c9f1474271461e265a9,Utilitarian,Telekom trouble,Low,Written,4,4,5,5,4,28,female,south african,at least 10 times each month
+6134d182408816f4c1284496,Utilitarian,Telekom trouble,Low,Written,1,1,1,1,1,24,female,south african,at least 10 times each month
+60fc39cce64c39328a7c8904,Utilitarian,Telekom trouble,High,Written,5,4,4,4,5,28,male,i'm polish,every day
+615bc2bfcbb7dff35fb83eb1,Utilitarian,Telekom app,Low,Choice,4,4,5,5,4,26,female,mexican,less than once a month
+r_811h0kxytldr32r,Utilitarian,Telekom app,Low,Choice,4,5,4,5,5,23,female,romanian,every day
+r_8x2jfrky1qir8w9,Utilitarian,Telekom trouble,High,Written,5,5,5,5,5,23,male,romania,less than once a month
+r_2ymu9plkrxivmcc,Utilitarian,Telekom app,High,Choice,4,2,4,3,2,20,female,dutch,at least 10 times each month
+r_2cshigainkkgkz7,Utilitarian,Telekom trouble,Low,Written,4,4,4,4,5,21,male,dutch,less than once a month
+r_27jwynuh8iiygez,Utilitarian,Telekom app,High,Choice,4,4,3,4,2,21,male,dutch,every day
+r_8iyqaplhrv5l8an,Utilitarian,Telekom trouble,Low,Written,2,2,2,4,2,20,female,dutch,at least once a month
+r_2dmauncwzdooltr,Utilitarian,Telekom trouble,High,Written,5,4,4,5,4,19,female,dutch,at least 10 times each month
+r_8cbvgp2y7ry2mbz,Utilitarian,Telekom app,Low,Choice,4,3,4,4,4,28,female,netherlands,at least once a month
+r_2gdnhihwshkfwpc,Utilitarian,Telekom trouble,High,Written,3,4,4,4,4,20,female,nederland,less than once a month
+r_2byubudjvqr89nu,Utilitarian,Telekom trouble,Low,Written,3,3,3,3,3,25,female,dutch,at least once a month
+r_8qailtncngbrbep,Utilitarian,Telekom app,Low,Choice,4,4,4,4,4,20,male,netherlands,at least once a month
+r_20tj0b1ppsywild,Utilitarian,Telekom trouble,High,Written,5,5,5,4,5,20,female,dutch,at least 10 times each month
+r_2sohu1eszolhdnv,Utilitarian,Telekom trouble,Low,Written,2,1,2,3,2,27,male,dutch,at least once a month
+r_2ztryzq4lplayx8,Utilitarian,Telekom app,Low,Choice,2,4,3,4,3,30,female,dutch,at least once a month
+r_28u94y8sywtdwq8,Utilitarian,Telekom app,High,Choice,4,3,4,4,3,23,female,romanian,every day
+5f53cfc2eeaa260e090f0620,Hedonic,Spa,High,Written,4,4,4,4,4,29,female,italian,less than once a month
+61003647d0809aa2668cd431,Hedonic,Movie,High,Choice,3,2,3,2,3,31,male,sweden,at least once a month
+665c6fbeaf50f4046ca86d06,Hedonic,Spa,Low,Written,5,5,5,4,5,24,female,south africa,every day
+6605c195e4727703228ef777,Hedonic,Spa,Low,Written,3,3,4,3,2,63,male,german,every day
+65fb3da16d2bed856350d7a3,Hedonic,Movie,Low,Choice,5,5,5,5,5,29,female,kenyan,at least once a month
+5f463b6fff834e000b9d679c,Hedonic,Movie,Low,Choice,3,2,3,2,2,31,female,portuguese,at least once a month
+663ad1e9c4066faf455c913d,Hedonic,Movie,Low,Choice,4,4,3,3,4,26,female,philippines,at least 10 times each month
+651abfa6940617e3459e5dd5,Hedonic,Movie,High,Choice,4,4,4,4,3,21,male,portuguese,at least once a month
+6694b2498544d5d9c6a5da1a,Hedonic,Spa,Low,Written,4,4,4,4,4,24,male,south africa,every day
+60feb47fe649c047dc5b75a5,Hedonic,Movie,Low,Choice,4,4,4,4,4,26,male,belgian,at least 10 times each month
+611a7dcc2dbcd2a013c5eccc,Hedonic,Spa,High,Written,4,4,4,4,3,27,female,south african,at least 10 times each month
+60fcec6fe01f1f9fee1ae9d3,Hedonic,Spa,High,Written,5,4,5,5,5,24,female,new zealand,at least once a month
+5f3e36440f2e8d0008474ef9,Hedonic,Movie,High,Choice,4,4,4,4,4,22,male,polish,at least once a month
+5edeacd530f30b14dabe6a55,Hedonic,Spa,Low,Written,3,3,1,2,2,27,female,portuguese,less than once a month
+655f5b404a09c686df3b0143,Hedonic,Spa,High,Written,4,4,4,4,4,19,male,portuguese,at least once a month
+5ea889a09796592de2e7af1e,Hedonic,Movie,High,Choice,4,4,3,4,4,35,female,italian,at least once a month
+614e0d800ab3a998d1bd1e58,Hedonic,Spa,Low,Written,1,1,1,2,2,32,female,venezuelan,at least 10 times each month
+669e7e481c1ca2a7e41ab2ea,Hedonic,Movie,High,Choice,5,5,5,5,5,21,female,south african,every day
+5eba98ceb89aff210c709192,Hedonic,Spa,Low,Written,1,2,2,2,2,22,male,poland,at least once a month
+66b76625c45257e6bced4fea,Hedonic,Spa,Low,Written,1,2,2,4,2,33,male,portuguese,at least once a month
+5c681639b65acc0001efc537,Hedonic,Movie,Low,Choice,4,3,4,4,4,31,female,estonian,at least once a month
+66963403ba8b89e2a6ddfd68,Hedonic,Movie,Low,Choice,3,3,4,3,3,22,female,spanish,less than once a month
+60bfbf3ea56be92d181d6bbb,Hedonic,Movie,High,Choice,5,5,5,5,5,23,female,portuguese,less than once a month
+66156e2820c794a9a34aad79,Hedonic,Spa,Low,Written,4,4,3,4,3,24,male,unknown,at least once a month
+616477d6533d65db91e19733,Hedonic,Spa,High,Written,4,4,4,4,4,25,male,south african,every day
+6036a87a040123d6635f7fa0,Hedonic,Spa,High,Written,4,4,4,5,5,20,male,polish,less than once a month
+603e80821e9e5ed5aa62a889,Hedonic,Spa,Low,Written,3,3,3,2,3,24,female,polish,at least once a month
+666d92377e3607bbf08ce90f,Hedonic,Movie,Low,Choice,5,5,5,4,4,24,male,south african,every day
+65f056bbe0fc7568c787af20,Hedonic,Movie,Low,Choice,2,3,3,4,3,22,male,indonesia,every day
+6693db35c1fb16b737ddce8a,Hedonic,Spa,Low,Written,5,5,5,5,5,25,female,south african,every day
+637a107251feecf07028be82,Hedonic,Movie,High,Choice,5,5,5,5,3,52,female,british,at least once a month
+66a51185455af479111579cb,Hedonic,Spa,High,Written,5,5,5,5,5,19,male,polish,at least once a month
+57f11328f283e200011bc93e,Hedonic,Movie,Low,Choice,2,3,3,3,2,41,female,british,less than once a month
+66a3a64f3c8295f770ac3272,Hedonic,Movie,High,Choice,5,5,5,5,5,26,female,south african,at least 10 times each month
+66645dfa2639fc47c5bca0a6,Hedonic,Movie,High,Choice,4,4,4,4,4,24,male,czech republic,less than once a month
+60d5e9938384f6644bd5bd4d,Hedonic,Spa,High,Written,5,5,5,5,5,42,female,south african,at least 10 times each month
+613744726274415ebbc8d2a9,Hedonic,Movie,Low,Choice,4,4,4,3,3,24,male,south african,at least 10 times each month
+6680d8d559d86547a149d54f,Hedonic,Movie,Low,Choice,3,4,4,4,3,35,female,united states,less than once a month
+6683fd9a8dbc9d9876b58c9b,Hedonic,Spa,High,Written,5,5,5,5,5,35,female,zimbabwean,every day
+60fd18cd4b7127534754a8d4,Hedonic,Movie,Low,Choice,5,5,4,5,5,22,female,zimbabwean,at least 10 times each month
+62b38acba8916f148c3b8098,Hedonic,Spa,High,Written,4,4,4,4,4,35,female,british,at least 10 times each month
+664b31baee5579f20c5358e4,Hedonic,Movie,High,Choice,4,4,4,4,4,27,male,malawian,at least once a month
+5faf92156055b1232afd56b9,Hedonic,Spa,Low,Written,4,5,4,5,5,25,male,polish,at least 10 times each month
+613ee5c73de62443db76d074,Hedonic,Movie,High,Choice,4,4,4,4,4,31,male,south african,at least once a month
+5b8d7d77b1b22d00017e2daf,Hedonic,Spa,High,Written,4,4,4,4,4,32,male,czech,at least 10 times each month
+6660fc25e5227a93c8c6d898,Hedonic,Spa,High,Written,5,5,5,5,5,25,male,polish,less than once a month
+66b098851ba0978e48ca4b42,Hedonic,Spa,Low,Written,2,1,2,3,1,37,male,portuguese,at least 10 times each month
+66cb3732dc5e6690d2a43b36,Hedonic,Spa,Low,Written,4,4,4,4,4,29,female,portuguese,at least once a month
+5f67738a1aadce071e716263,Hedonic,Spa,High,Written,4,5,5,4,4,26,female,white,less than once a month
+615a2a654f4be71b8bfa94c8,Hedonic,Spa,Low,Written,4,5,4,4,4,25,female,south african,at least 10 times each month
+584e7a66e42c2a00013099ac,Hedonic,Spa,Low,Written,4,4,4,4,3,37,female,portuguese,at least once a month
+665b1c02e29aaf66d17b791d,Hedonic,Movie,Low,Choice,5,5,5,5,5,22,female,south african,at least 10 times each month
+61563a4b0def9000ccc976ec,Hedonic,Movie,Low,Choice,5,5,4,4,4,30,female,south african,at least once a month
+611cebb780fbae98c5bcc84d,Hedonic,Spa,High,Written,4,5,5,5,5,25,female,south african,at least 10 times each month
+613bbc01b01c173a6d911321,Hedonic,Movie,High,Choice,3,4,2,4,2,21,female,south african,less than once a month
+66703fd4b424dc5e493e3adc,Hedonic,Movie,High,Choice,5,5,4,4,5,34,male,belgian,at least 10 times each month
+6576151e5e75311b432c3b96,Hedonic,Movie,Low,Choice,3,4,4,4,4,34,male,spanish,at least once a month
+589b7f625e63bf00013b2e5a,Hedonic,Movie,Low,Choice,4,4,4,5,3,35,male,polish,at least 10 times each month
+66acdb5739d47156da1d18be,Hedonic,Movie,Low,Choice,5,5,5,5,5,28,female,south african,less than once a month
+6693d0e5c711c52f1320149e,Hedonic,Spa,Low,Written,2,2,2,3,1,21,female,south african,at least 10 times each month
+60f1f0451c60dfa03f25531a,Hedonic,Movie,High,Choice,5,5,4,5,4,31,female,south african,every day
+66d8a5fcdcdd34adcd38d1e5,Hedonic,Movie,High,Choice,3,3,4,4,3,23,male,portuguese,at least once a month
+66e356181bdfe0282dd07c87,Hedonic,Movie,High,Choice,3,4,4,4,4,62,female,canadian,at least once a month
+65e2025fc4de67d74ba271f2,Hedonic,Spa,High,Written,4,4,5,5,4,23,female,south african,every day
+661d3447f977e449bd755459,Hedonic,Movie,High,Choice,4,4,4,3,3,37,male,slovak,at least once a month
+66a67135cca4efbce8327375,Hedonic,Spa,High,Written,5,5,5,5,5,23,male,south african,every day
+6105cde05e18eeaa7cc8b24f,Hedonic,Movie,High,Choice,5,5,5,5,5,26,male,south african,every day
+66a287b7a0302b57e2b96205,Hedonic,Movie,High,Choice,5,5,5,5,5,39,male,portuguese,less than once a month
+656998a1d2d8b1331551082c,Hedonic,Spa,High,Written,4,4,4,4,2,40,male,netherlands,at least once a month
+60f49fa1963e8464f9d7d406,Hedonic,Movie,High,Choice,5,5,5,5,5,24,female,portuguese,at least once a month
+664b50c641af886936a71fac,Hedonic,Movie,Low,Choice,4,5,5,4,4,26,female,south african,every day
+66019b2e4e8fd03400e394f9,Hedonic,Spa,Low,Written,4,4,4,4,3,46,female,british,at least once a month
+66cf3502ea08afada2a1076b,Hedonic,Spa,High,Written,4,5,4,5,5,25,female,south african,every day
+669d476f27367ae721b664b1,Hedonic,Movie,High,Choice,4,4,4,4,4,22,female,zimbabwean,less than once a month
+61059ab28eaa44a30ae5f466,Hedonic,Movie,Low,Choice,5,5,5,5,5,21,male,south african,less than once a month
+6131d01bc956974e057e9f72,Hedonic,Movie,Low,Choice,4,4,4,4,4,33,female,south african,every day
+60e89bd16ee135094cbf23ec,Hedonic,Movie,Low,Choice,3,3,3,4,2,25,female,south african,less than once a month
+66b76c1a8425a6fff0ac88d7,Hedonic,Movie,Low,Choice,4,4,5,4,5,24,female,south african,at least once a month
+66c49503a807af05d99fad68,Hedonic,Spa,High,Written,4,4,4,5,4,27,male,south african,every day
+664b33c939ab486472a88ace,Hedonic,Movie,Low,Choice,5,4,4,5,5,25,male,kenyan,every day
+668d47c713ff36650d859118,Hedonic,Spa,Low,Written,3,2,4,4,4,36,female,south african,at least 10 times each month
+66756b98b57dc3e151a38741,Hedonic,Spa,Low,Written,5,4,5,4,4,64,female,south african,every day
+5da74e9437d4210016492810,Hedonic,Spa,Low,Written,5,5,4,5,5,54,male,canadian,less than once a month
+66cf3774f6e07e4e6279ea16,Hedonic,Movie,High,Choice,5,5,5,5,5,56,female,british,less than once a month
+666938a68c36057d8ab74e9d,Hedonic,Spa,Low,Written,5,5,5,5,5,25,female,south african,every day
+6697c2177d987a6d52b2b964,Hedonic,Spa,High,Written,5,5,5,5,5,33,female,south african,at least once a month
+66793f97418f09f7e4a0b656,Hedonic,Spa,High,Written,5,5,5,5,5,30,female,south africa,every day
+612d16ff90c1ff5cff902e18,Hedonic,Spa,Low,Written,4,4,4,4,4,45,female,south african,at least once a month
+60e0907bda8ec656b17c6134,Hedonic,Movie,High,Choice,5,5,5,5,5,42,female,canadian,at least once a month
+60e94a95eed542e75d045ca6,Hedonic,Movie,High,Choice,5,5,5,5,5,39,female,south african,at least once a month
+66f7a22cf32bc38603a05165,Hedonic,Spa,Low,Written,2,3,2,2,2,33,male,zimbabwean,every day
+66a1023ddcd4b6e7168d98c3,Hedonic,Movie,Low,Choice,5,5,5,5,5,21,male,south africa,every day
+66ab9251bb25bc9c486ce04a,Hedonic,Spa,High,Written,4,4,4,4,4,24,male,polish,at least 10 times each month
+615b37de9f81596034aeb896,Hedonic,Movie,High,Choice,5,5,5,5,5,25,female,south african,every day
+6168426ad3853e5729c2770e,Hedonic,Spa,High,Written,4,5,4,5,5,23,female,south african,at least once a month
+66b7726512260645748420b0,Hedonic,Spa,Low,Written,1,3,2,3,2,21,female,south african,at least once a month
+66dcc3f16b5907268579a346,Hedonic,Movie,Low,Choice,4,4,4,4,5,54,female,south africa,at least 10 times each month
+6664842b53a71f13d63dbe83,Hedonic,Spa,High,Written,5,5,5,5,5,26,female,black,every day
+66927b4d9352702ee451cf28,Hedonic,Spa,High,Written,5,5,5,5,5,30,female,nigerian,at least 10 times each month
+614fbd530c7854cde85dbf43,Hedonic,Spa,High,Written,5,5,5,5,5,33,female,south african,at least 10 times each month
+5cd07e08db3fce00135afd9c,Hedonic,Movie,High,Choice,4,4,4,4,3,26,male,spanish,at least once a month
+66913f5de0b10efeacb0f31b,Hedonic,Movie,High,Choice,4,5,4,5,4,24,female,polish,at least once a month
+66475d61f83ac61e9bf5dacd,Hedonic,Spa,Low,Written,3,3,3,3,2,25,female,south african,at least 10 times each month
+66d5bc0e88c4f509f28f8824,Hedonic,Spa,High,Written,5,5,5,5,5,34,female,south african,every day
+6524da5820d972fe6f9d0ac9,Hedonic,Movie,High,Choice,4,4,4,4,4,51,male,south african,at least once a month
+5f9eeebb30a3e74d62bd808a,Hedonic,Spa,High,Written,5,5,4,5,5,22,male,polish,at least once a month
+66a9d1c0d252862c79b503c4,Hedonic,Movie,Low,Choice,4,4,4,4,4,24,female,african,at least once a month
+60f5a332d13bb868d7724c52,Hedonic,Spa,Low,Written,3,3,3,3,4,37,female,portuguese,less than once a month
+5efdb1ed5b71be024f8e2104,Hedonic,Spa,Low,Written,1,1,1,1,1,27,male,south african,at least 10 times each month
+664deceed1f97a96830a2176,Hedonic,Spa,High,Written,3,4,4,5,2,34,male,swedish,at least once a month
+5fd8b3ef6a260626886363c1,Hedonic,Movie,Low,Choice,4,3,4,3,3,24,male,greel,at least 10 times each month
+66d85640baa4ca2525728869,Hedonic,Spa,Low,Written,4,3,4,2,4,24,male,greek,at least once a month
+615fdd9674ec001e9d325841,Hedonic,Spa,High,Written,4,5,4,5,5,27,female,south african,at least once a month
+6581a3af5cb933e9ed4d7ba8,Hedonic,Spa,Low,Written,3,2,3,2,2,24,female,south african,at least once a month
+5af2d425347a4a000177a00c,Hedonic,Spa,Low,Written,2,3,3,3,2,57,male,usa,at least once a month
+5c460444c173f7000187ad06,Hedonic,Movie,Low,Choice,4,4,4,4,5,21,male,israel,at least once a month
+66a6175af8c864679dae69b3,Hedonic,Movie,High,Choice,5,5,5,5,5,25,female,south african,at least 10 times each month
+6697c756ce2d2ac402134be6,Hedonic,Movie,High,Choice,4,5,5,5,4,35,male,south africa,at least 10 times each month
+6646070b5d4bd66d46c831dc,Hedonic,Movie,Low,Choice,5,4,5,4,5,23,male,dutch,at least once a month
+611e054ef17cae2d05569cc2,Hedonic,Movie,Low,Choice,4,4,4,4,4,50,male,zimbabwean,at least 10 times each month
+666f40ac4c884f3ec38046d0,Hedonic,Spa,Low,Written,1,2,2,2,2,25,male,south african,at least once a month
+66ceca5eafe43c5c9ebfb30c,Hedonic,Movie,High,Choice,4,5,5,5,5,27,female,black,at least once a month
+60ddce06d1556fd085432049,Hedonic,Movie,High,Choice,2,4,3,4,4,48,male,nigerian,at least 10 times each month
+5f96a099a99ec900082909c3,Hedonic,Spa,High,Written,5,5,5,5,5,23,female,slovenian,at least 10 times each month
+6671d6c481d3578f72ab157f,Hedonic,Movie,Low,Choice,5,4,4,4,5,33,male,south african,at least once a month
+667d9f1861f144d3b6da3e81,Hedonic,Spa,High,Written,5,5,5,5,5,24,female,zimbwabwean,at least 10 times each month
+66a64b1d729fee55efe89579,Hedonic,Movie,High,Choice,5,5,5,5,5,32,female,zimbabwean,every day
+602eda053a3b7ab564f938f5,Hedonic,Spa,High,Written,4,4,4,3,4,30,male,portuguese,at least once a month
+66ae4bb6618c4fc7d374f99e,Hedonic,Spa,High,Written,5,5,5,5,5,31,female,south africa,every day
+66cf204f13fa5755106ccb83,Hedonic,Spa,High,Written,5,5,5,5,5,24,male,south african,every day
+668007f685093c7d9737a1aa,Hedonic,Movie,High,Choice,5,5,5,5,5,39,male,nigerian,at least 10 times each month
+664e2bcd8427c10022c3404b,Hedonic,Spa,Low,Written,4,4,3,4,3,23,female,south african,at least 10 times each month
+66d8f2111f1a60aeca1c3599,Hedonic,Spa,Low,Written,4,3,3,3,3,67,female,south african,less than once a month
+6101327737f1cdc226011570,Hedonic,Movie,Low,Choice,4,4,4,3,3,55,female,unknown,at least once a month
+5c10e5c5753adc0001590f2c,Hedonic,Movie,Low,Choice,3,3,4,3,4,34,female,polish,at least once a month
+612fb3ff9de32163155ceaf3,Hedonic,Movie,High,Choice,4,5,4,4,4,25,female,south african,at least once a month
+660ac057e97fa9b32914bb6d,Hedonic,Spa,Low,Written,4,4,4,5,4,53,male,south african,every day
+665ee79f4163abc138a0a093,Hedonic,Spa,High,Written,5,5,5,5,5,26,female,kenyan,at least 10 times each month
+614abc44acc108636a702aa9,Hedonic,Movie,High,Choice,5,5,5,5,5,25,male,african,at least 10 times each month
+6162b219ce146c3f929c5c4c,Hedonic,Movie,Low,Choice,4,4,4,4,3,28,female,south african,at least once a month
+60f43127b2b2e32120869426,Hedonic,Movie,High,Choice,5,4,4,4,5,23,male,hungarian,every day
+611fb1635c5f446a6bb2848d,Hedonic,Movie,Low,Choice,4,4,4,5,4,26,female,african,at least 10 times each month
+66b223908f1c34d220a67a9c,Hedonic,Movie,Low,Choice,3,3,2,2,1,30,male,south african,every day
+66b288cf788b139df178ce5e,Hedonic,Spa,Low,Written,4,4,4,3,4,31,female,united kingdom,at least 10 times each month
+616c6a09431cb82a7a8b77c4,Hedonic,Spa,Low,Written,1,1,3,4,1,27,non-binary / third gender,portuguese,less than once a month
+667b163baffe1ebea066a248,Hedonic,Spa,High,Written,1,2,5,1,3,26,male,polish,at least once a month
+58828d8beae1f900010574ba,Hedonic,Spa,High,Written,5,5,5,5,5,32,female,portuguese,less than once a month
+611d1c9f1474271461e265a9,Hedonic,Spa,Low,Written,4,4,4,4,4,28,female,south african,at least 10 times each month
+6134d182408816f4c1284496,Hedonic,Movie,Low,Choice,4,4,4,4,4,24,female,south african,at least 10 times each month
+60fc39cce64c39328a7c8904,Hedonic,Spa,Low,Written,2,3,2,3,3,28,male,i'm polish,every day
+615bc2bfcbb7dff35fb83eb1,Hedonic,Movie,High,Choice,4,4,4,4,4,26,female,mexican,less than once a month
+r_811h0kxytldr32r,Hedonic,Movie,High,Choice,4,4,4,4,4,23,female,romanian,every day
+r_8x2jfrky1qir8w9,Hedonic,Spa,Low,Written,2,3,2,3,1,23,male,romania,less than once a month
+r_2ymu9plkrxivmcc,Hedonic,Movie,Low,Choice,3,2,4,4,2,20,female,dutch,at least 10 times each month
+r_2cshigainkkgkz7,Hedonic,Spa,High,Written,5,5,5,5,5,21,male,dutch,less than once a month
+r_27jwynuh8iiygez,Hedonic,Spa,High,Written,5,5,4,4,5,21,male,dutch,every day
+r_8iyqaplhrv5l8an,Hedonic,Spa,Low,Written,3,3,1,3,2,20,female,dutch,at least once a month
+r_2dmauncwzdooltr,Hedonic,Movie,Low,Choice,3,4,4,4,4,19,female,dutch,at least 10 times each month
+r_8cbvgp2y7ry2mbz,Hedonic,Movie,High,Choice,4,4,4,4,4,28,female,netherlands,at least once a month
+r_2gdnhihwshkfwpc,Hedonic,Movie,Low,Choice,2,4,4,4,2,20,female,nederland,less than once a month
+r_2byubudjvqr89nu,Hedonic,Spa,High,Written,4,4,4,4,4,25,female,dutch,at least once a month
+r_8qailtncngbrbep,Hedonic,Spa,Low,Written,3,2,2,2,2,20,male,netherlands,at least once a month
+r_20tj0b1ppsywild,Hedonic,Spa,Low,Written,3,3,4,5,4,20,female,dutch,at least 10 times each month
+r_2sohu1eszolhdnv,Hedonic,Movie,Low,Choice,2,2,3,2,2,27,male,dutch,at least once a month
+r_2ztryzq4lplayx8,Hedonic,Movie,High,Choice,5,3,4,5,4,30,female,dutch,at least once a month
+r_28u94y8sywtdwq8,Hedonic,Movie,Low,Choice,3,3,3,2,4,23,female,romanian,every day
